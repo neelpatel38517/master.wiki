@@ -1,5 +1,5 @@
 <html>
 <head>
-<title>Master</title>
+Master
 </head>
 </html>
